@@ -1,0 +1,38 @@
+
+header {
+    margin: 0;
+    background-color: black;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    z-index: 999;
+}
+
+header .logo {
+    flex: 1;
+    text-align: right;
+}
+
+header .logo img {
+    width: 50px;
+    height: 50px;
+}
+
+header nav {
+    flex: 9;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav ul li {
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}

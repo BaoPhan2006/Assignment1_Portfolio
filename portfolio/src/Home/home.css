@@ -1,0 +1,25 @@
+.home {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    margin: 30px auto;
+    padding: 10px;
+    box-shadow: 5px 5px 5px 5px grey;
+}
+
+section button {
+    padding: 10px;
+    background-color: #0099FF;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .5s all ease;
+    transform: scale(1);
+    border-style: none;
+}
+
+section button:hover {
+    transform: scale(1.2);
+}
